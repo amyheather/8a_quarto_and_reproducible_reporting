@@ -1,4 +1,3 @@
-.~lock
-*.pyc
-.venv/
-hello_quarto.html
+/.quarto/
+**/*.quarto_ipynb
+_site
